@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35828.75 d17.13
+VisualStudioVersion = 17.13.35828.75
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ISRPO_Laba_14", "ISRPO_Laba_14\ISRPO_Laba_14.csproj", "{F297035B-3528-4F66-B53D-13C108A27FBD}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBinding", "DataBinding\DataBinding.csproj", "{631A12A1-E529-4831-9E98-969D79EAD63E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceManagement", "InvoiceManagement\InvoiceManagement.csproj", "{82BA0251-1EF5-468F-B1C5-F89678C22EAF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{631A12A1-E529-4831-9E98-969D79EAD63E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{631A12A1-E529-4831-9E98-969D79EAD63E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{631A12A1-E529-4831-9E98-969D79EAD63E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82BA0251-1EF5-468F-B1C5-F89678C22EAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82BA0251-1EF5-468F-B1C5-F89678C22EAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82BA0251-1EF5-468F-B1C5-F89678C22EAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82BA0251-1EF5-468F-B1C5-F89678C22EAF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

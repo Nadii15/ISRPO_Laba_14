@@ -8,23 +8,37 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="30*"/>
-            <RowDefinition Height="66*"/>
-            <RowDefinition Height="68*"/>
-            <RowDefinition Height="237*"/>
-            <RowDefinition Height="33*"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="10"/>
         </Grid.RowDefinitions>
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="29*"/>
-            <ColumnDefinition Width="166*"/>
-            <ColumnDefinition Width="568*"/>
-            <ColumnDefinition Width="37*"/>
-        </Grid.ColumnDefinitions>
-        <Label Grid.Column="1" Content="Name" HorizontalAlignment="Left" Margin="10,0,0,0" Grid.Row="1" VerticalAlignment="Center" Width="126" Height="46" FontSize="24"/>
-        <Label Grid.Column="1" Content="Label" HorizontalAlignment="Left" Margin="10,0,0,0" Grid.Row="2" VerticalAlignment="Center" Width="126" Height="48" FontSize="24"/>
-        <Button Grid.Column="1" Content="Info" Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="193" Margin="22,17,0,0" Grid.Row="3" VerticalAlignment="Top" Width="698" FontSize="48" Click="Button_Click"/>
-        <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="10,30,0,0" TextWrapping="Wrap" Text="{Binding Path=Name,Mode=TwoWay}" VerticalAlignment="Top" Width="544" Height="46" Grid.RowSpan="2"/>
-        <TextBox Grid.Column="2" HorizontalAlignment="Left" Height="48" Margin="10,0,0,0" Grid.Row="2" TextWrapping="Wrap" Text="{Binding Path=Age,Mode=TwoWay}" VerticalAlignment="Center" Width="544"/>
         
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="10"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="10"/>
+        </Grid.ColumnDefinitions>
+
+        <ListBox x:Name="ListBoxNames"
+                 Grid.Column="1"
+                 Grid.Row="1"
+                 SelectionMode="Multiple">
+            
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Name, StringFormat='Name: {0}'}"/>
+                        <TextBlock Text="{Binding Age, StringFormat='Age: {0}'}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <Button Grid.Column="1" Grid.Row="3"
+                Content="Show Selected"
+                Click="Button_Click"/>
+
     </Grid>
 </Window>
